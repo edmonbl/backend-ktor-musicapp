@@ -14,9 +14,9 @@ object DatabaseFactory {
 
         val config = HikariConfig().apply {
             driverClassName = "org.postgresql.Driver"
-            jdbcUrl = "jdbc:postgresql://localhost:5432/musica_db"
+            jdbcUrl = "jdbc:postgresql://localhost:5432/musicaapp_db"
             username = "postgres"
-            password = "1234"  // ← La contraseña que usas en pgAdmin
+            password = "admin"  // ← La contraseña que usas en pgAdmin
             maximumPoolSize = 10
             isAutoCommit = false
             transactionIsolation = "TRANSACTION_REPEATABLE_READ"
